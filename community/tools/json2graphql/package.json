@@ -14,12 +14,12 @@
     "@oclif/errors": "^1.1.2",
     "@oclif/plugin-help": "^2.0.5",
     "cli-ux": "^4.7.3",
-    "graphqurl": "^0.3.2",
+    "graphqurl": "^2.0.0",
     "moment": "^2.22.2",
     "node-fetch": "^2.2.0"
   },
   "devDependencies": {
-    "eslint": "^4.19.1",
+    "eslint": "^10.2.0",
     "eslint-config-oclif": "^1.5.1"
   },
   "engines": {
