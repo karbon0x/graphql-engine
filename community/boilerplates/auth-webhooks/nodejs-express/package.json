@@ -10,8 +10,8 @@
   "author": "wawhal",
   "license": "ISC",
   "dependencies": {
-    "express": "^4.16.3",
-    "firebase-admin": "^5.12.1",
-    "request": "^2.87.0"
+    "express": "^4.22.1",
+    "firebase-admin": "^13.8.0",
+    "request": "^2.88.2"
   }
 }
